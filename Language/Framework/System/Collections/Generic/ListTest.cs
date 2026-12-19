@@ -582,32 +582,32 @@ public class ListTest
             return result;
         }
     }
+}
 
-    public class TestProduct
-    {
-        public string Name { get; set; }
-        public int Price { get; set; }
-        public int Code { get; set; }
-        public DateTime PurchaseData { get; set; }
-    }
+public class TestProduct
+{
+    public string Name { get; set; }
+    public int Price { get; set; }
+    public int Code { get; set; }
+    public DateTime PurchaseData { get; set; }
+}
 
-    public class TestProductReview
-    {
-        public int Code { get; set; }
-        public string Name { get; set; }
-        public string Description { get; set; }
-    }
+public class TestProductReview
+{
+    public int Code { get; set; }
+    public string Name { get; set; }
+    public string Description { get; set; }
+}
 
-    public abstract class BaseTest
-    {
-        public int Value { get; set; } = 0;
-    }
+public abstract class BaseTest
+{
+    public int Value { get; set; } = 0;
+}
 
-    public class Test1 : BaseTest
-    {
-    }
+public class Test1 : BaseTest
+{
+}
 
-    public class Test2 : BaseTest
-    {
-    }
+public class Test2 : BaseTest
+{
 }
